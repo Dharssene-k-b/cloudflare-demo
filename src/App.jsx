@@ -31,11 +31,11 @@ function App() {
 
       <div className="buttons">
         <button onClick={() => setCount(c => c - 1)}>
-          Decrement
+          +
         </button>
 
         <button onClick={() => setCount(c => c + 1)}>
-          Increment
+          -
         </button>
 
         <button onClick={() => setCount(0)}>
