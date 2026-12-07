@@ -1,0 +1,18 @@
+
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "react-demo",
+  "main": "./worker/index.js",
+  "compatibility_date": "2026-12-07",
+  "vars": {
+    "APP_ENV": "development",
+    "APP_MESSAGE": "Hello from environment variables!"
+  },
+
+  "assets": {
+    "not_found_handling": "single-page-application",
+    "run_worker_first": [
+      "/api/*"
+    ]
+  }
+}
